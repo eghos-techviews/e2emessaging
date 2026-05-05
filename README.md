@@ -1,9 +1,18 @@
 # WhisperBox — End-to-End Encrypted Messaging
 
-A Stage 4B techathon project. Messages are encrypted on the client before they leave your device. The server stores only ciphertext and public keys — it is cryptographically blind to message content.
+End-To-End Encrypted Messaging, messages are encrypted on the client before they leave your device. The server stores only ciphertext and public keys — it is cryptographically blind to message content.
 
 **Live demo:** [whisperbox-client.vercel.app](https://whisperbox-client.vercel.app) _(deploy after submission)_  
 **Backend API:** [whisperbox.koyeb.app](https://whisperbox.koyeb.app/docs)
+
+
+
+**Live URL:** https://e2emessaging.vercel.app/
+**Github repo:** https://github.com/eghos-techviews/e2emessaging.git
+
+Open [http://localhost:5173](http://localhost:5173).
+
+No environment variables needed — the backend is hosted.
 
 ---
 
@@ -157,11 +166,14 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173).
 
+Live URL: https://e2emessaging.vercel.app/
+Github repo: https://github.com/eghos-techviews/e2emessaging.git
+
 No environment variables needed — the backend is hosted.
 
 ## Building for Production
 
 ```bash
 npm run build
-# Output in dist/ — deploy to Vercel, Netlify, or any static host
+
 ```
